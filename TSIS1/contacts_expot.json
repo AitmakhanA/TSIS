@@ -1,0 +1,41 @@
+[
+    {
+        "first_name": "Alikhan",
+        "last_name": "Aitmakhan",
+        "email": null,
+        "birthday": null,
+        "group": "School",
+        "phones": [
+            {
+                "phone": "+7 778 874 0799",
+                "type": "mobile"
+            }
+        ]
+    },
+    {
+        "first_name": "Adiyat",
+        "last_name": "Saddanov",
+        "email": null,
+        "birthday": null,
+        "group": "School",
+        "phones": [
+            {
+                "phone": "+7 700 469 4824",
+                "type": "mobile"
+            }
+        ]
+    },
+    {
+        "first_name": "Mazga",
+        "last_name": "Arman",
+        "email": null,
+        "birthday": null,
+        "group": null,
+        "phones": [
+            {
+                "phone": "+7 707 731 846 44",
+                "type": "mobile"
+            }
+        ]
+    }
+]
